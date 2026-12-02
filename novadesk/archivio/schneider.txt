@@ -1,0 +1,55 @@
+NovaDesk archive|Schneider|2026-12-02
+mpcb|GV2ME01|TeSys GV2 0.1-0.16 A
+mpcb|GV2ME02|TeSys GV2 0.16-0.25 A
+mpcb|GV2ME03|TeSys GV2 0.25-0.4 A
+mpcb|GV2ME04|TeSys GV2 0.4-0.63 A
+mpcb|GV2ME05|TeSys GV2 0.63-1 A
+mpcb|GV2ME06|TeSys GV2 1-1.6 A
+mpcb|GV2ME07|TeSys GV2 1.6-2.5 A
+mpcb|GV2ME08|TeSys GV2 2.5-4 A
+mpcb|GV2ME10|TeSys GV2 4-6.3 A
+mpcb|GV2ME14|TeSys GV2 6-10 A
+mpcb|GV2ME16|TeSys GV2 9-14 A
+mpcb|GV2ME20|TeSys GV2 13-18 A
+mpcb|GV2ME21|TeSys GV2 17-23 A
+mpcb|GV2ME22|TeSys GV2 20-25 A
+mpcb|GV2ME32|TeSys GV2 24-32 A
+overload|LRD01|TeSys LRD 0.1-0.16 A cl.10
+overload|LRD02|TeSys LRD 0.16-0.25 A cl.10
+overload|LRD03|TeSys LRD 0.25-0.4 A cl.10
+overload|LRD04|TeSys LRD 0.4-0.63 A cl.10
+overload|LRD05|TeSys LRD 0.63-1 A cl.10
+overload|LRD06|TeSys LRD 1-1.6 A cl.10
+overload|LRD07|TeSys LRD 1.6-2.5 A cl.10
+overload|LRD08|TeSys LRD 2.5-4 A cl.10
+overload|LRD10|TeSys LRD 4-6 A cl.10
+overload|LRD12|TeSys LRD 5.5-8 A cl.10
+overload|LRD14|TeSys LRD 7-10 A cl.10
+overload|LRD16|TeSys LRD 9-13 A cl.10
+overload|LRD21|TeSys LRD 12-18 A cl.10
+overload|LRD22|TeSys LRD 16-24 A cl.10
+overload|LRD32|TeSys LRD 23-32 A cl.10
+contactor|LC1D09P7|TeSys D 4 kW 9 A 230VAC
+contactor|LC1D09BD|TeSys D 4 kW 9 A 24VDC
+contactor|LC1D12P7|TeSys D 5.5 kW 12 A 230VAC
+contactor|LC1D12BD|TeSys D 5.5 kW 12 A 24VDC
+contactor|LC1D18P7|TeSys D 7.5 kW 18 A 230VAC
+contactor|LC1D18BD|TeSys D 7.5 kW 18 A 24VDC
+contactor|LC1D25P7|TeSys D 11 kW 25 A 230VAC
+contactor|LC1D25BD|TeSys D 11 kW 25 A 24VDC
+contactor|LC1D32P7|TeSys D 15 kW 32 A 230VAC
+contactor|LC1D32BD|TeSys D 15 kW 32 A 24VDC
+mcb1|A9F74106|Acti9 iC60N 1P C6
+mcb3|A9F74306|Acti9 iC60N 3P C6
+mcb1|A9F74110|Acti9 iC60N 1P C10
+mcb3|A9F74310|Acti9 iC60N 3P C10
+mcb1|A9F74116|Acti9 iC60N 1P C16
+mcb3|A9F74316|Acti9 iC60N 3P C16
+mcb1|A9F74120|Acti9 iC60N 1P C20
+mcb3|A9F74320|Acti9 iC60N 3P C20
+mcb1|A9F74125|Acti9 iC60N 1P C25
+mcb3|A9F74325|Acti9 iC60N 3P C25
+mcb1|A9F74132|Acti9 iC60N 1P C32
+mcb3|A9F74332|Acti9 iC60N 3P C32
+mcb1|A9F74140|Acti9 iC60N 1P C40
+mcb3|A9F74340|Acti9 iC60N 3P C40

@@ -1,0 +1,6 @@
+# NovaDesk brands|1
+# name|file|devices|date
+ABB|abb|38|2026-12-02
+Finder|finder|5|2026-12-02
+Schneider|schneider|54|2026-12-02
+Siemens|siemens|86|2026-12-02

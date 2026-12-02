@@ -1,0 +1,6 @@
+NovaDesk archive|Finder|2026-12-02
+relay|40.52.9.024.0000|2CO 8A coil 24VDC
+relay|40.52.8.230.0000|2CO 8A coil 230VAC
+relay|40.61.9.024.0000|1CO 16A coil 24VDC
+relay|40.61.8.230.0000|1CO 16A coil 230VAC
+timer|80.01.0.240.0000|Multifunction 12-240V AC/DC
