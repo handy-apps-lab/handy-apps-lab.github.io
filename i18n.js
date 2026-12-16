@@ -272,6 +272,11 @@ function pickLang() {
 function applyLang(lang, extra) {
   const t = { ...T.en, ...T[lang], ...((extra && (extra[lang] || extra.en)) || {}) };
   document.documentElement.lang = lang;
+  // pozele din Anteprima, în limba aleasă
+  document.querySelectorAll('[data-shot]').forEach((a) => {
+    const f = 'img/shots/' + lang + '/' + a.dataset.shot;
+    a.href = f; const im = a.querySelector('img'); if (im) im.src = f;
+  });
   document.querySelectorAll('[data-t]').forEach((el) => {
     const v = t[el.dataset.t];
     if (v !== undefined) el.innerHTML = v;
