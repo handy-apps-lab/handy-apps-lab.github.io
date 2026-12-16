@@ -6,7 +6,7 @@ const REPO = 'https://github.com/handy-apps-lab/handy-apps-lab.github.io';
 const LINKS = {
   fixallAndroid: REPO + '/releases/download/fixall-android-v0.0.3/FixAll-0.0.3.apk',
   fixallWindows: REPO + '/releases/download/fixall-windows-v1.2.0/FixAll-Setup-1.2.0.exe',
-  playerAndroid: REPO + '/releases/download/player-android-v1.0.0/Player-1.0.0.apk',
+  playerAndroid: REPO + '/releases/download/player-android-v1.0.1/Player-1.0.1.apk',
   coffee: 'https://ko-fi.com/handyappslab',
   issues: REPO + '/issues',
   // discuții pe aplicație (GitHub Discussions, câte o categorie pe program)
