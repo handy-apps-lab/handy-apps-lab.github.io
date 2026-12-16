@@ -122,3 +122,11 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space
 .coffee-nav { color: #FF5E5B !important; font-weight: 600; }
 .coffee-card { text-align: center; }
 .coffee-card .btns { justify-content: center; }
+
+/* „Cum arată”: poze din aplicație */
+.shots-title { font-weight: 600; margin: 12px 0 6px; font-size: .95em; }
+.shots { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+.shots a { flex: 0 0 auto; }
+.shots img { height: 210px; width: auto; border-radius: 12px; border: 1px solid rgba(127,127,127,.3); display: block; }
+.shots.wide img { height: auto; width: 100%; max-width: 520px; }
+.shots.wide a { flex: 1 1 auto; }
