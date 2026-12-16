@@ -131,3 +131,14 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space
 .shots.wide img { height: auto; width: 100%; max-width: 520px; }
 .shots.wide a { flex: 1 1 auto; }
 .logo-img { width: 34px; height: 34px; display: block; border-radius: 9px; }
+
+/* anteprima mare cu săgeți */
+.lb { position: fixed; inset: 0; background: rgba(0,0,0,.88); display: none; align-items: center; justify-content: center; z-index: 1000; }
+.lb.on { display: flex; }
+.lb img { max-width: 86vw; max-height: 86vh; border-radius: 14px; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+.lb button { position: absolute; background: rgba(255,255,255,.14); color: #fff; border: 0; cursor: pointer; border-radius: 50%; width: 52px; height: 52px; font-size: 34px; line-height: 1; display: grid; place-items: center; }
+.lb button:hover { background: rgba(255,255,255,.28); }
+.lb-p { left: 2vw; } .lb-n { right: 2vw; } .lb-x { top: 14px; right: 14px; width: 44px !important; height: 44px !important; font-size: 30px !important; }
+.lb.one .lb-p, .lb.one .lb-n { display: none; }
+.lb-c { position: absolute; bottom: 16px; left: 0; right: 0; text-align: center; color: #ddd; font-size: 14px; }
+.shots a { cursor: zoom-in; }
