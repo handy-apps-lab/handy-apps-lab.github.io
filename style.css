@@ -115,3 +115,10 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space
   .bar { justify-content: space-between; }
   .hero { padding: 40px 0 24px; }
 }
+
+/* ☕ Ko-fi */
+.btn.coffee { background: #FF5E5B; color: #fff; }
+.btn.coffee:hover { filter: brightness(1.05); }
+.coffee-nav { color: #FF5E5B !important; font-weight: 600; }
+.coffee-card { text-align: center; }
+.coffee-card .btns { justify-content: center; }
