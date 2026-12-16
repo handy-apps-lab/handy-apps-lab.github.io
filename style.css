@@ -130,3 +130,4 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space
 .shots img { height: 210px; width: auto; border-radius: 12px; border: 1px solid rgba(127,127,127,.3); display: block; }
 .shots.wide img { height: auto; width: 100%; max-width: 520px; }
 .shots.wide a { flex: 1 1 auto; }
+.logo-img { width: 34px; height: 34px; display: block; border-radius: 9px; }
