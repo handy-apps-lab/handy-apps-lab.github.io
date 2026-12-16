@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /novadesk/
+Disallow: /.dev/
+
+Sitemap: https://handy-apps-lab.github.io/sitemap.xml
