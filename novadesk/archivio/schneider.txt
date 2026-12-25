@@ -1,4 +1,4 @@
-NovaDesk archive|Schneider|2026-12-02
+NovaDesk archive|Schneider|2026-12-12
 mpcb|GV2ME01|TeSys GV2 0.1-0.16 A
 mpcb|GV2ME02|TeSys GV2 0.16-0.25 A
 mpcb|GV2ME03|TeSys GV2 0.25-0.4 A
@@ -53,3 +53,12 @@ mcb1|A9F74132|Acti9 iC60N 1P C32
 mcb3|A9F74332|Acti9 iC60N 3P C32
 mcb1|A9F74140|Acti9 iC60N 1P C40
 mcb3|A9F74340|Acti9 iC60N 3P C40
+vfd|ATV12|Altivar 12 3x230V, manual terminals|R/L1 S/L2 T/L3 PE LI1 LI2 LI3 LI4 +24V COM AI1 5V|U/T1 V/T2 W/T3 PE AO1 R1A R1B R1C
+vfd|ATV340|Altivar Machine, power only|L1 L2 L3 PE|U V W PE
+vfd|ATV630|Altivar Process, power only|L1 L2 L3 PE|U V W PE
+plc|TM221CE24T|Modicon M221 24 I/O Ethernet|24V 0V PE COM I0 I1 I2 I3 I4 I5 I6 I7 I8 I9 I10 I11 I12 I13|Q0 Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8 Q9 V+ V- 0V AN0 AN1
+plc|TM241CE24T|Modicon M241 24 I/O Ethernet
+plcmod|TM3DI16|TM3 16 DI 24VDC
+plcmod|TM3DQ16T|TM3 16 DQ transistor
+plcmod|TM3AI4|TM3 4 AI
+plcmod|TM3AQ2|TM3 2 AQ

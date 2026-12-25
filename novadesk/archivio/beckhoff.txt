@@ -1,0 +1,7 @@
+NovaDesk archive|Beckhoff|2026-12-12
+plc|CX9020|Embedded PC, EtherCAT
+plcmod|EK1100|EtherCAT coupler
+plcmod|EL1008|8 DI 24VDC
+plcmod|EL2008|8 DO 24VDC
+plcmod|EL3064|4 AI 0-10V
+plcmod|EL4004|4 AO 0-10V

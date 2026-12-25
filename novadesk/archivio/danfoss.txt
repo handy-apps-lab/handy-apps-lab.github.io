@@ -1,0 +1,4 @@
+NovaDesk archive|Danfoss|2026-12-12
+vfd|FC51|VLT Micro Drive, manual terminals|L1/L L2 L3/N PE 12 18 19 20 27 29 33 50 53 55 60|U V W PE 42 01 02 03 61 68 69
+vfd|FC102|VLT HVAC Drive, manual terminals|91 92 93 95 12 13 18 19 27 29 32 33 20 37|96 97 98 99 39 42 50 53 54 55 01 02 03 04 05 06 61 68 69
+vfd|FC202|VLT AQUA Drive, power only|91 92 93 95|96 97 98 99

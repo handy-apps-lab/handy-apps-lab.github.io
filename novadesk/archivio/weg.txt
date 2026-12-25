@@ -1,0 +1,3 @@
+NovaDesk archive|WEG|2026-12-12
+vfd|CFW500|CFW500, power only|L1 L2 L3 PE|U V W PE
+vfd|CFW11|CFW11, power only|L1 L2 L3 PE|U V W PE

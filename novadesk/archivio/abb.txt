@@ -1,4 +1,4 @@
-NovaDesk archive|ABB|2026-12-02
+NovaDesk archive|ABB|2026-12-12
 mpcb|MS116-0.16|MS116 0.1-0.16 A
 mpcb|MS116-0.25|MS116 0.16-0.25 A
 mpcb|MS116-0.4|MS116 0.25-0.4 A
@@ -37,3 +37,6 @@ contactor|AF12-30-10-13|AF 5.5 kW 100-250V AC/DC 1NO
 contactor|AF16-30-10-13|AF 7.5 kW 100-250V AC/DC 1NO
 contactor|AF26-30-10-13|AF 11 kW 100-250V AC/DC 1NO
 contactor|AF30-30-10-13|AF 15 kW 100-250V AC/DC 1NO
+vfd|ACS380|Machinery drive, power only|L1 L2 L3 PE|U V W PE
+vfd|ACS480|General drive, power only|L1 L2 L3 PE|U V W PE
+vfd|ACS880|Industrial drive, power only|L1 L2 L3 PE|U V W PE

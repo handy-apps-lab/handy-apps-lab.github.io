@@ -1,0 +1,3 @@
+NovaDesk archive|SEW|2026-12-12
+vfd|MOVITRAC LTE-B|MOVITRAC LTE-B, power only|L1 L2 L3 PE|U V W PE
+vfd|MOVITRAC B|MOVITRAC B, power only|L1 L2 L3 PE|U V W PE

@@ -1,0 +1,4 @@
+NovaDesk archive|Delta|2026-12-12
+vfd|MS300|MS300, power only|L1 L2 L3 PE|U V W PE
+vfd|C2000|C2000, power only|L1 L2 L3 PE|U V W PE
+vfd|VFD-E|VFD-E, power only|L1 L2 L3 PE|U V W PE

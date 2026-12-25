@@ -1,0 +1,3 @@
+NovaDesk archive|Lenze|2026-12-12
+vfd|i550|i550 cabinet, power only|L1 L2 L3 PE|U V W PE
+vfd|8400|8400, power only|L1 L2 L3 PE|U V W PE

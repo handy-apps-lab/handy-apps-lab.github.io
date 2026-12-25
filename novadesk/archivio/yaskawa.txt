@@ -1,0 +1,4 @@
+NovaDesk archive|Yaskawa|2026-12-12
+vfd|GA700|GA700, power only|L1 L2 L3 PE|U V W PE
+vfd|V1000|V1000, manual terminals|R/L1 S/L2 T/L3 PE S1 S2 S3 S4 S5 S6 S7 SC HC H1 RP|U/T1 V/T2 W/T3 PE A1 A2 +V AC AM MP P1 P2 PC MA MB MC R+ R- S+ S- IG
+vfd|A1000|A1000, power only|L1 L2 L3 PE|U V W PE
