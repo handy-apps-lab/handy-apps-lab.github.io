@@ -1,4 +1,4 @@
-NovaDesk archive|Schneider|2026-12-12
+NovaDesk archive|Schneider|2026-12-25
 mpcb|GV2ME01|TeSys GV2 0.1-0.16 A
 mpcb|GV2ME02|TeSys GV2 0.16-0.25 A
 mpcb|GV2ME03|TeSys GV2 0.25-0.4 A
@@ -14,21 +14,21 @@ mpcb|GV2ME20|TeSys GV2 13-18 A
 mpcb|GV2ME21|TeSys GV2 17-23 A
 mpcb|GV2ME22|TeSys GV2 20-25 A
 mpcb|GV2ME32|TeSys GV2 24-32 A
-overload|LRD01|TeSys LRD 0.1-0.16 A cl.10
-overload|LRD02|TeSys LRD 0.16-0.25 A cl.10
-overload|LRD03|TeSys LRD 0.25-0.4 A cl.10
-overload|LRD04|TeSys LRD 0.4-0.63 A cl.10
-overload|LRD05|TeSys LRD 0.63-1 A cl.10
-overload|LRD06|TeSys LRD 1-1.6 A cl.10
-overload|LRD07|TeSys LRD 1.6-2.5 A cl.10
-overload|LRD08|TeSys LRD 2.5-4 A cl.10
-overload|LRD10|TeSys LRD 4-6 A cl.10
-overload|LRD12|TeSys LRD 5.5-8 A cl.10
-overload|LRD14|TeSys LRD 7-10 A cl.10
-overload|LRD16|TeSys LRD 9-13 A cl.10
-overload|LRD21|TeSys LRD 12-18 A cl.10
-overload|LRD22|TeSys LRD 16-24 A cl.10
-overload|LRD32|TeSys LRD 23-32 A cl.10
+overload|LRD01|TeSys LRD 0.1-0.16 A cl.10A
+overload|LRD02|TeSys LRD 0.16-0.25 A cl.10A
+overload|LRD03|TeSys LRD 0.25-0.4 A cl.10A
+overload|LRD04|TeSys LRD 0.4-0.63 A cl.10A
+overload|LRD05|TeSys LRD 0.63-1 A cl.10A
+overload|LRD06|TeSys LRD 1-1.6 A cl.10A
+overload|LRD07|TeSys LRD 1.6-2.5 A cl.10A
+overload|LRD08|TeSys LRD 2.5-4 A cl.10A
+overload|LRD10|TeSys LRD 4-6 A cl.10A
+overload|LRD12|TeSys LRD 5.5-8 A cl.10A
+overload|LRD14|TeSys LRD 7-10 A cl.10A
+overload|LRD16|TeSys LRD 9-13 A cl.10A
+overload|LRD21|TeSys LRD 12-18 A cl.10A
+overload|LRD22|TeSys LRD 16-24 A cl.10A
+overload|LRD32|TeSys LRD 23-32 A cl.10A
 contactor|LC1D09P7|TeSys D 4 kW 9 A 230VAC
 contactor|LC1D09BD|TeSys D 4 kW 9 A 24VDC
 contactor|LC1D12P7|TeSys D 5.5 kW 12 A 230VAC

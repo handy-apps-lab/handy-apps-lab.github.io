@@ -1,6 +1,6 @@
 # NovaDesk brands|1
 # name|file|devices|date
-ABB|abb|41|2026-12-12
+ABB|abb|41|2026-12-25
 Allen-Bradley|allen-bradley|7|2026-12-12
 Beckhoff|beckhoff|6|2026-12-12
 Danfoss|danfoss|3|2026-12-12
@@ -10,8 +10,8 @@ Lenze|lenze|2|2026-12-12
 Mitsubishi|mitsubishi|8|2026-12-12
 Omron|omron|8|2026-12-12
 SEW|sew|2|2026-12-12
-Schneider|schneider|63|2026-12-12
-Siemens|siemens|95|2026-12-12
+Schneider|schneider|63|2026-12-25
+Siemens|siemens|95|2026-12-25
 WAGO|wago|5|2026-12-12
 WEG|weg|2|2026-12-12
 Yaskawa|yaskawa|3|2026-12-12
